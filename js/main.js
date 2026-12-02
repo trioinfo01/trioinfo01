@@ -11,6 +11,7 @@ const heroIndicators = document.querySelectorAll(".hero__indicators span");
 const revealTargets = document.querySelectorAll(
   "main .section-nav, .hero__video, .brand, .hero__content, " +
     ".services__header, .service-card, .about__copy, .about__emblem, " +
+    ".about__team-header, .team-card, " +
     ".projects__header, .project-card, .contact__content, .contact__image-wrap, " +
   ".site-footer__inner",
 );

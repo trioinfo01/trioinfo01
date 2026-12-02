@@ -700,6 +700,144 @@ a {
   margin: 12px 0 0;
 }
 
+.about__team {
+  width: min(100% - 112px, 1280px);
+  padding-block: 16px clamp(64px, 8vh, 96px);
+}
+
+.about__team-header {
+  margin-bottom: 28px;
+}
+
+.about__team-header .about__eyebrow {
+  margin-bottom: 10px;
+  color: #e99b0c;
+}
+
+.about__team-header h3 {
+  margin: 0;
+  color: #20232a;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.about__team-list {
+  display: grid;
+  gap: 18px;
+}
+
+.team-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  align-items: center;
+  gap: 24px 32px;
+  padding: 24px 32px;
+  background: #f9fafb;
+  border: 1px solid #e6e8ec;
+  border-radius: 16px;
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.team-card:hover {
+  border-color: #d6d9e0;
+  box-shadow: 0 8px 24px rgba(16, 17, 20, 0.04);
+}
+
+.team-card__profile {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-width: 0;
+}
+
+.team-card__avatar {
+  display: block;
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.team-card__info {
+  min-width: 0;
+}
+
+.team-card__name {
+  margin: 0 0 4px;
+  color: #20232a;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(20px, 2vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.team-card__role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.team-card__role-accent {
+  color: #e99b0c;
+  font-weight: 700;
+}
+
+.team-card__role-sep {
+  color: #cbd0d8;
+  font-weight: 400;
+}
+
+.team-card__role-title {
+  color: #20232a;
+  font-weight: 600;
+}
+
+.team-card__bio {
+  margin: 0;
+  color: #555b66;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.team-card__quote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  padding-left: 32px;
+  border-left: 1px solid #eaecf0;
+  text-align: right;
+}
+
+.team-card__quote-mark {
+  margin-bottom: 6px;
+  color: #e99b0c;
+  font-family: "Space Grotesk", serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.team-card__quote-text {
+  max-width: 240px;
+  margin: 0;
+  color: #20232a;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
 .projects {
   position: relative;
   background: #101114;
@@ -1167,6 +1305,13 @@ a {
   color: #d89000;
 }
 
+.contact__meta-link--social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+
 .contact__meta-note {
   color: #555b66;
   font-weight: 500;
@@ -1498,6 +1643,44 @@ a {
     width: min(100%, 220px);
     max-height: 24vh;
     margin-bottom: 12px;
+  }
+
+  .about__team {
+    width: calc(100% - 40px);
+    padding-block: 12px 48px;
+  }
+
+  .about__team-header {
+    margin-bottom: 20px;
+  }
+
+  .team-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .team-card__profile {
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .team-card__avatar {
+    width: 72px;
+    height: 72px;
+  }
+
+  .team-card__quote {
+    align-items: flex-start;
+    padding-top: 14px;
+    padding-left: 0;
+    border-top: 1px solid #eaecf0;
+    border-left: 0;
+    text-align: left;
+  }
+
+  .team-card__quote-text {
+    max-width: none;
   }
 
   .projects__inner {
