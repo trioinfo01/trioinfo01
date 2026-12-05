@@ -1,9 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.trioinfo.in/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/logo-square.png</image:loc>
+      <image:title>TrioInfo Official Logo</image:title>
+      <image:caption>TrioInfo - Full-Stack Software Development, AI and Cloud Solutions</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/projects/brillthrill.png</image:loc>
+      <image:title>BrillThrill Project by TrioInfo</image:title>
+      <image:caption>BrillThrill e-commerce website built by TrioInfo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/character1.png</image:loc>
+      <image:title>TrioInfo Team Collaboration</image:title>
+      <image:caption>TrioInfo team building digital products</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/team/harisudhan.jpg</image:loc>
+      <image:title>Harisudhan - Co-Founder &amp; CEO, Technical Lead at TrioInfo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/team/venkateshwaran.jpg</image:loc>
+      <image:title>Venkateshwaran S - Co-Founder &amp; Customer Experience Lead at TrioInfo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.trioinfo.in/assets/images/team/mageshwaran.jpg</image:loc>
+      <image:title>Mageshwaran M - Co-Founder &amp; Software Development Lead at TrioInfo</image:title>
+    </image:image>
   </url>
 </urlset>

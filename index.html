@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="hzS_zsFaCDfy9qiSeqs4j4BmNfprOfeVVxa9N6TdOOU" />
   <title>TrioInfo | Full-Stack Software Development, AI &amp; Cloud Solutions</title>
   <meta name="description"
     content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure. Turning bold ideas into reliable digital products." />
@@ -29,25 +28,29 @@
     content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure." />
   <meta property="og:url" content="https://www.trioinfo.in/" />
   <meta property="og:image" content="https://www.trioinfo.in/assets/images/logo-square.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="TrioInfo Logo" />
   <meta property="og:locale" content="en_IN" />
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="TrioInfo | Full-Stack Software Development, AI &amp; Cloud Solutions" />
   <meta name="twitter:description"
     content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure." />
   <meta name="twitter:image" content="https://www.trioinfo.in/assets/images/logo-square.png" />
 
-  <!-- Structured Data (Google Search Logo & Organization) -->
+  <!-- Structured Data (Google Search Logo, Business Info & Projects) -->
   <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "Organization",
+            "@type": ["Organization", "ProfessionalService"],
             "@id": "https://www.trioinfo.in/#organization",
             "name": "TrioInfo",
+            "alternateName": "TRIOINFO",
+            "description": "TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure.",
             "url": "https://www.trioinfo.in/",
             "logo": {
               "@type": "ImageObject",
@@ -55,8 +58,25 @@
               "width": 512,
               "height": 512
             },
+            "image": [
+              "https://www.trioinfo.in/assets/images/logo-square.png",
+              "https://www.trioinfo.in/assets/images/projects/brillthrill.png",
+              "https://www.trioinfo.in/assets/images/character1.png"
+            ],
             "email": "trioinfo01@gmail.com",
             "telephone": "+91-96291-29936",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91-96291-29936",
+              "email": "trioinfo01@gmail.com",
+              "contactType": "customer service",
+              "areaServed": "IN",
+              "availableLanguage": ["English", "Tamil"]
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
             "sameAs": [
               "https://www.instagram.com/trioinfo.in"
             ],
@@ -64,17 +84,20 @@
               {
                 "@type": "Person",
                 "name": "Harisudhan",
-                "jobTitle": "Co-Founder & CEO, Technical Lead"
+                "jobTitle": "Co-Founder & CEO, Technical Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/harisudhan.jpg"
               },
               {
                 "@type": "Person",
                 "name": "Venkateshwaran S",
-                "jobTitle": "Co-Founder & Customer Experience Lead"
+                "jobTitle": "Co-Founder & Customer Experience Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/venkateshwaran.jpg"
               },
               {
                 "@type": "Person",
                 "name": "Mageshwaran M",
-                "jobTitle": "Co-Founder & Software Development Lead"
+                "jobTitle": "Co-Founder & Software Development Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/mageshwaran.jpg"
               }
             ]
           },
@@ -86,6 +109,46 @@
             "publisher": {
               "@id": "https://www.trioinfo.in/#organization"
             }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.trioinfo.in/#webpage",
+            "url": "https://www.trioinfo.in/",
+            "name": "TrioInfo | Full-Stack Software Development, AI & Cloud Solutions",
+            "isPartOf": {
+              "@id": "https://www.trioinfo.in/#website"
+            },
+            "about": {
+              "@id": "https://www.trioinfo.in/#organization"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://www.trioinfo.in/assets/images/logo-square.png",
+              "width": 512,
+              "height": 512
+            },
+            "thumbnailUrl": "https://www.trioinfo.in/assets/images/logo-square.png"
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://www.trioinfo.in/#projects",
+            "name": "TrioInfo Projects",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "BrillThrill",
+                  "description": "An online e-commerce destination for thoughtfully crafted handmade and homemade products.",
+                  "url": "https://thebrillthrill.com",
+                  "image": "https://www.trioinfo.in/assets/images/projects/brillthrill.png",
+                  "creator": {
+                    "@id": "https://www.trioinfo.in/#organization"
+                  }
+                }
+              }
+            ]
           }
         ]
       }
