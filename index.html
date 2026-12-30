@@ -1,201 +1,565 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>trioinfo solution — Smart POS App for Android</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="style.css" />
+  <title>TrioInfo | Full-Stack Software Development, AI &amp; Cloud Solutions</title>
+  <meta name="description"
+    content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure. Turning bold ideas into reliable digital products." />
+  <meta name="keywords"
+    content="TrioInfo, software development, full-stack development, web development, mobile app development, AI automation, cloud infrastructure, IT solutions" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#090909" />
+  <link rel="canonical" href="https://www.trioinfo.in/" />
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TrioInfo" />
+  <meta property="og:title" content="TrioInfo | Full-Stack Software Development, AI &amp; Cloud Solutions" />
+  <meta property="og:description"
+    content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure." />
+  <meta property="og:url" content="https://www.trioinfo.in/" />
+  <meta property="og:image" content="https://www.trioinfo.in/assets/images/logo-square.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="TrioInfo Logo" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TrioInfo | Full-Stack Software Development, AI &amp; Cloud Solutions" />
+  <meta name="twitter:description"
+    content="TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure." />
+  <meta name="twitter:image" content="https://www.trioinfo.in/assets/images/logo-square.png" />
+
+  <!-- Structured Data (Google Search Logo, Business Info & Projects) -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["Organization", "ProfessionalService"],
+            "@id": "https://www.trioinfo.in/#organization",
+            "name": "TrioInfo",
+            "alternateName": "TRIOINFO",
+            "description": "TrioInfo builds custom web and mobile applications, AI-powered automation, and scalable cloud infrastructure.",
+            "url": "https://www.trioinfo.in/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.trioinfo.in/assets/images/logo-square.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": [
+              "https://www.trioinfo.in/assets/images/logo-square.png",
+              "https://www.trioinfo.in/assets/images/projects/brillthrill.png",
+              "https://www.trioinfo.in/assets/images/character1.png"
+            ],
+            "email": "trioinfo01@gmail.com",
+            "telephone": "+91-96291-29936",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91-96291-29936",
+              "email": "trioinfo01@gmail.com",
+              "contactType": "customer service",
+              "areaServed": "IN",
+              "availableLanguage": ["English", "Tamil"]
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
+            "sameAs": [
+              "https://www.instagram.com/trioinfo.in"
+            ],
+            "founder": [
+              {
+                "@type": "Person",
+                "name": "Harisudhan",
+                "jobTitle": "Co-Founder & CEO, Technical Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/harisudhan.jpg"
+              },
+              {
+                "@type": "Person",
+                "name": "Venkateshwaran S",
+                "jobTitle": "Co-Founder & Customer Experience Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/venkateshwaran.jpg"
+              },
+              {
+                "@type": "Person",
+                "name": "Mageshwaran M",
+                "jobTitle": "Co-Founder & Software Development Lead",
+                "image": "https://www.trioinfo.in/assets/images/team/mageshwaran.jpg"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.trioinfo.in/#website",
+            "url": "https://www.trioinfo.in/",
+            "name": "TrioInfo",
+            "publisher": {
+              "@id": "https://www.trioinfo.in/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.trioinfo.in/#webpage",
+            "url": "https://www.trioinfo.in/",
+            "name": "TrioInfo | Full-Stack Software Development, AI & Cloud Solutions",
+            "isPartOf": {
+              "@id": "https://www.trioinfo.in/#website"
+            },
+            "about": {
+              "@id": "https://www.trioinfo.in/#organization"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://www.trioinfo.in/assets/images/logo-square.png",
+              "width": 512,
+              "height": 512
+            },
+            "thumbnailUrl": "https://www.trioinfo.in/assets/images/logo-square.png"
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://www.trioinfo.in/#projects",
+            "name": "TrioInfo Projects",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "BrillThrill",
+                  "description": "An online e-commerce destination for thoughtfully crafted handmade and homemade products.",
+                  "url": "https://thebrillthrill.com",
+                  "image": "https://www.trioinfo.in/assets/images/projects/brillthrill.png",
+                  "creator": {
+                    "@id": "https://www.trioinfo.in/#organization"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
 </head>
-<body>
-  <main class="hero" id="hero">
-    <!-- Desktop Background & Phone Screen Overlay -->
-    <div class="bg-layer bg-desktop" aria-hidden="true">
-      <div class="desktop-stage">
-        <img src="assets/images/pc-background.png" alt="" class="desktop-bg-img" />
-        <!-- Interactive POS Screen inside the blank phone in pc-background.png -->
-        <div class="phone-screen-overlay" aria-hidden="true">
-          <div class="phone-ui">
-            <div class="phone-brand">
-              <span class="phone-brand-main">trioinfo</span>
-              <span class="phone-brand-sub">solution</span>
-            </div>
 
-            <div class="phone-pos-badge">
-              <svg class="phone-pos-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="6" width="16" height="10" rx="2" fill="#13233A"/>
-                <rect x="13" y="9" width="10" height="4" rx="1" fill="#FFFFFF"/>
-                <path d="M18 16V20" stroke="#13233A" stroke-width="3" stroke-linecap="round"/>
-                <path d="M8 22C8 20.3431 9.34315 19 11 19H37C38.6569 19 40 20.3431 40 22L42 33H6L8 22Z" fill="#13233A"/>
-                <rect x="13" y="23" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="19" y="23" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="25" y="23" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="31" y="23" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="13" y="28" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="19" y="28" width="4" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="25" y="28" width="10" height="3" rx="0.8" fill="#FFFFFF"/>
-                <rect x="5" y="34" width="38" height="7" rx="2" fill="#13233A"/>
-                <rect x="20" y="36.5" width="8" height="2" rx="1" fill="#FFFFFF"/>
-              </svg>
-              <span class="phone-pos-title">POS</span>
-            </div>
-
-            <ul class="phone-menu">
-              <li class="phone-menu-item">
-                <span class="pm-icon">
-                  <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="2" width="14" height="16" rx="2" fill="#13233A"/><path d="M6 6H14M6 10H14M6 14H10" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
-                </span>
-                <span>Billing</span>
-              </li>
-              <li class="phone-menu-item">
-                <span class="pm-icon">
-                  <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="2" fill="#13233A"/><path d="M6 13V10M10 13V7M14 13V9" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
-                </span>
-                <span>Sales</span>
-              </li>
-              <li class="phone-menu-item">
-                <span class="pm-icon">
-                  <svg viewBox="0 0 20 20" fill="none"><path d="M10 2L17 6V14L10 18L3 14V6L10 2Z" fill="#13233A"/><path d="M10 10L17 6M10 10V18M10 10L3 6" stroke="#fff" stroke-width="1.4"/></svg>
-                </span>
-                <span>Inventory</span>
-              </li>
-              <li class="phone-menu-item">
-                <span class="pm-icon">
-                  <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="2" fill="#13233A"/><path d="M6 12L9 9L11.5 11.5L14.5 7.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-                <span>Reports</span>
-              </li>
-            </ul>
-
-            <div class="phone-start-btn">Start</div>
-          </div>
-        </div>
+<body class="is-loading">
+  <div class="preloader" id="preloader" role="status" aria-label="Loading TrioInfo website">
+    <div class="preloader__content">
+      <img class="preloader__logo" src="assets/images/logo.png" alt="" />
+      <p class="preloader__brand">TRIOINFO</p>
+      <div class="preloader__dots" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
     </div>
+  </div>
 
-    <!-- Mobile Background -->
-    <div class="bg-layer bg-mobile" aria-hidden="true">
-      <img src="assets/images/background.png" alt="" class="mobile-bg-img" />
-    </div>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <nav class="section-nav" aria-label="Home section navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <video class="hero__video" id="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"
+        tabindex="-1" data-desktop-src="assets/video/hero.mp4" data-mobile-src="assets/video/herosection-mobile.mp4">
+      </video>
 
-    <!-- Main Content Container -->
-    <div class="content-shell">
-      <header class="brand">
-        <img src="assets/images/company_logo.jpeg" alt="trioinfo solution" class="brand-logo" />
-        <div class="brand-text">
-          <span class="brand-main">trioinfo</span>
-          <span class="brand-sub">solution</span>
-        </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#home" aria-label="Fullstack home">
+          <img class="brand__logo" src="assets/images/logo.png" alt="" />
+          <span class="brand__name">TRIOINFO</span>
+        </a>
+
       </header>
 
-      <section class="hero-copy" aria-live="polite">
-        <h1 class="hero-title" id="heroTitle">
-          Smart POS<br />
-          App for Android
+      <div class="hero__content">
+        <p class="hero__eyebrow"><span></span> Bold Ideas · Intelligent Technology · Built to Scale</p>
+        <h1 id="hero-title">
+          <span class="hero__headline-lead" data-hero-lead>Ideas into</span>
+          <span data-hero-headline>digital reality.</span>
         </h1>
-        <p class="hero-subtitle" id="heroSubtitle">
-          Manage sales, inventory and billing<br />
-          from anywhere, anytime.
+        <p class="hero__description" data-hero-description>
+          We bring thoughtful design and powerful technology together to build
+          digital experiences that move your business forward.
         </p>
-        <div class="hero-dots" id="heroDots" aria-label="Slide indicators"></div>
-      </section>
-
-      <section class="features" aria-label="Key Features">
-        <div class="features-track" id="featuresTrack">
-        <article class="feature-card" data-feature="Fast Billing">
-          <div class="feature-icon-box">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M8 11H13.5L17.2 28.2C17.4 29.2 18.3 30 19.4 30H35.6C36.7 30 37.6 29.2 37.8 28.2L40.5 16H15" stroke="#13233A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M16.5 21H39.2M17.5 25.5H38.2" stroke="#13233A" stroke-width="2.2" stroke-linecap="round"/>
-              <circle cx="20" cy="35.5" r="2.6" stroke="#13233A" stroke-width="2.4"/>
-              <circle cx="34" cy="35.5" r="2.6" stroke="#13233A" stroke-width="2.4"/>
-            </svg>
-          </div>
-          <span class="feature-label">Fast Billing</span>
-        </article>
-
-        <div class="feature-divider" aria-hidden="true"></div>
-
-        <article class="feature-card" data-feature="Inventory Control">
-          <div class="feature-icon-box">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M24 9L37 16.5V31.5L24 39L11 31.5V16.5L24 9Z" stroke="#13233A" stroke-width="2.8" stroke-linejoin="round"/>
-              <path d="M11 16.5L24 24L37 16.5" stroke="#13233A" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M24 24V39" stroke="#13233A" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M17.5 12.8L30.5 20.2" stroke="#13233A" stroke-width="2.2" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <span class="feature-label">Inventory <br />Control</span>
-        </article>
-
-        <div class="feature-divider" aria-hidden="true"></div>
-
-        <article class="feature-card" data-feature="Sales Reports">
-          <div class="feature-icon-box">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="11" y="29" width="4.5" height="7" rx="1" fill="#13233A"/>
-              <rect x="18.5" y="24.5" width="4.5" height="11.5" rx="1" fill="#13233A"/>
-              <rect x="26" y="20" width="4.5" height="16" rx="1" fill="#13233A"/>
-              <rect x="33.5" y="16" width="4.5" height="20" rx="1" fill="#13233A"/>
-              <path d="M12 22.5L21 16.5L27 18.5L36.5 10.5" stroke="#13233A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M31.5 10.5H36.5V15.5" stroke="#13233A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <span class="feature-label">Sales Reports</span>
-        </article>
-
-        <div class="feature-divider" aria-hidden="true"></div>
-
-        <article class="feature-card" data-feature="Cloud Sync">
-          <div class="feature-icon-box">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M15.5 34H34C37.866 34 41 30.866 41 27C41 23.437 38.338 20.496 34.89 20.058C33.864 14.901 29.316 11 23.85 11C17.637 11 12.6 16.037 12.6 22.25C12.6 22.426 12.604 22.601 12.612 22.775C9.424 23.516 7 26.375 7 29.8C7 32.119 8.881 34 11.2 34H15.5Z" stroke="#13233A" stroke-width="2.8" stroke-linejoin="round"/>
-              <path d="M21 23.5C21.8 21.8 23.5 20.8 25.4 21C27.1 21.2 28.4 22.3 29 23.8" stroke="#13233A" stroke-width="2.2" stroke-linecap="round"/>
-              <path d="M29 26.5C28.2 28.2 26.5 29.2 24.6 29C22.9 28.8 21.6 27.7 21 26.2" stroke="#13233A" stroke-width="2.2" stroke-linecap="round"/>
-              <path d="M27.4 23.8H29.4V21.8" stroke="#13233A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M22.6 26.2H20.6V28.2" stroke="#13233A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <span class="feature-label">Cloud Sync</span>
-        </article>
-        </div>
-      </section>
-
-      <div class="cta-group">
-        <button type="button" class="download-btn" id="downloadBtn" data-apk-url="https://github.com/trioinfo01/trioinfo01/releases/download/v1.0/triobill.apk">
-          <svg class="download-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M12 4V15M12 15L7.5 10.5M12 15L16.5 10.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M5 17V18.5C5 19.3284 5.67157 20 6.5 20H17.5C18.3284 20 19 19.3284 19 18.5V17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-          </svg>
-          <span>Download APK</span>
-        </button>
-
-        <div class="android-badge">
-          <svg class="android-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M7.5 9.5C7.5 6.8 9.5 5 12 5C14.5 5 16.5 6.8 16.5 9.5V10H7.5V9.5Z" fill="#78C257"/>
-            <path d="M8.8 5.8L7.4 3.8M15.2 5.8L16.6 3.8" stroke="#78C257" stroke-width="1.5" stroke-linecap="round"/>
-            <circle cx="10.2" cy="7.9" r="0.7" fill="#FFFFFF"/>
-            <circle cx="13.8" cy="7.9" r="0.7" fill="#FFFFFF"/>
-            <rect x="7.5" y="11" width="9" height="7" rx="1.4" fill="#78C257"/>
-            <rect x="4.5" y="11" width="2" height="5.5" rx="1" fill="#78C257"/>
-            <rect x="17.5" y="11" width="2" height="5.5" rx="1" fill="#78C257"/>
-            <rect x="9.3" y="18" width="2" height="3.2" rx="1" fill="#78C257"/>
-            <rect x="12.7" y="18" width="2" height="3.2" rx="1" fill="#78C257"/>
-          </svg>
-          <span>Available on Android Devices</span>
+        <div class="hero__indicators" aria-hidden="true">
+          <span class="is-active"></span>
+          <span></span>
+          <span></span>
         </div>
       </div>
-    </div>
+
+    </section>
+
+    <section class="services" id="services" aria-label="Our services">
+      <nav class="section-nav" aria-label="Services section navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="services__inner">
+        <header class="services__header">
+          <p class="services__eyebrow">What we do</p>
+          <h2>Services built to move you forward.</h2>
+        </header>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__tag">Fullstack Node</span>
+            </div>
+            <h2>Fullstack Development</h2>
+            <p>
+              End-to-end web and mobile applications designed with scalable
+              architectures, modern frameworks, and robust database layers.
+            </p>
+            <ul>
+              <li>Enterprise Web Applications</li>
+              <li>Reactive Single-Page Apps</li>
+              <li>Scalable Backend Systems</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__tag">Innovation Node</span>
+            </div>
+            <h2>AI &amp; Tech Innovation</h2>
+            <p>
+              Harnessing artificial intelligence, neural networks, and modern
+              data processing algorithms to automate and scale intelligent
+              business decisions.
+            </p>
+            <ul>
+              <li>Custom AI &amp; Machine Learning</li>
+              <li>Intelligent Process Automation</li>
+              <li>Data Processing Algorithms</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__tag">Operations Node</span>
+            </div>
+            <h2>DevOps &amp; Cloud Systems</h2>
+            <p>
+              Resilient cloud infrastructure, continuous deployment workflows,
+              and round-the-clock automated monitoring ensuring maximum uptime.
+            </p>
+            <ul>
+              <li>Automated CI/CD Pipelines</li>
+              <li>Cloud Infrastructure</li>
+              <li>24/7 System Monitoring</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <nav class="section-nav" aria-label="About section navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="about__content">
+        <div class="about__copy">
+          <p class="about__eyebrow">About Trioinfo</p>
+          <h2 id="about-title">Driven by Passion, Built for Reliability</h2>
+          <p>
+            At TrioInfo, our foundation rests upon three inseparable
+            principles: technical precision in software development,
+            relentless curiosity in innovative algorithms, and operational
+            resilience in cloud infrastructure.
+          </p>
+          <p>
+            From university innovation hubs to high-growth enterprises, our
+            team transforms ambitious concepts into digital reality.
+          </p>
+
+          <div class="about__stats" aria-label="Our results">
+            <div class="about__stat">
+              <strong>100%</strong>
+              <span>Fullstack Quality</span>
+            </div>
+            <div class="about__stat">
+              <strong>3x</strong>
+              <span>Faster Innovation</span>
+            </div>
+            <div class="about__stat">
+              <strong>99.9%</strong>
+              <span>System Uptime</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about__emblem">
+          <img src="assets/images/logo.png" alt="TrioInfo emblem" />
+          <h3>The Trio Emblem</h3>
+          <p>
+            Red, Gold &amp; Slate representing Development, Innovation, and
+            Cloud Infrastructure connected in harmony.
+          </p>
+        </aside>
+      </div>
+
+      <div class="about__team" aria-labelledby="about-team-title">
+        <header class="about__team-header">
+          <p class="about__eyebrow">The Trio &middot; 3 Co-Founders</p>
+          <h3 id="about-team-title">Three minds building TrioInfo together.</h3>
+        </header>
+
+        <div class="about__team-list">
+          <article class="team-card">
+            <div class="team-card__profile">
+              <img class="team-card__avatar" src="assets/images/team/harisudhan.jpg" alt="Harisudhan" loading="lazy" />
+              <div class="team-card__info">
+                <h4 class="team-card__name">Harisudhan</h4>
+                <p class="team-card__role">
+                  <span class="team-card__role-accent">Co-Founder &amp; CEO</span>
+                  <span class="team-card__role-sep" aria-hidden="true">|</span>
+                  <span class="team-card__role-title">Technical Lead</span>
+                </p>
+                <p class="team-card__bio">
+                  Company leadership, software architecture and core development.
+                </p>
+              </div>
+            </div>
+            <div class="team-card__quote">
+              <span class="team-card__quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="team-card__quote-text">
+                Architecting clarity from vision to code.
+              </p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__profile">
+              <img class="team-card__avatar" src="assets/images/team/venkateshwaran.jpg" alt="Venkateshwaran S"
+                loading="lazy" />
+              <div class="team-card__info">
+                <h4 class="team-card__name">Venkateshwaran S</h4>
+                <p class="team-card__role">
+                  <span class="team-card__role-accent">Co-Founder &amp;</span>
+                  <span class="team-card__role-title">Customer Experience Lead</span>
+                </p>
+                <p class="team-card__bio">
+                  Software testing, customer support and digital marketing.
+                </p>
+              </div>
+            </div>
+            <div class="team-card__quote">
+              <span class="team-card__quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="team-card__quote-text">
+                Turning every interaction into lasting trust.
+              </p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__profile">
+              <img class="team-card__avatar" src="assets/images/team/mageshwaran.jpg" alt="Mageshwaran M"
+                loading="lazy" />
+              <div class="team-card__info">
+                <h4 class="team-card__name">Mageshwaran M</h4>
+                <p class="team-card__role">
+                  <span class="team-card__role-accent">Co-Founder &amp;</span>
+                  <span class="team-card__role-title">Software Development Lead</span>
+                </p>
+                <p class="team-card__bio">
+                  Bug fixing, software maintenance and feature development.
+                </p>
+              </div>
+            </div>
+            <div class="team-card__quote">
+              <span class="team-card__quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="team-card__quote-text">
+                Engineering reliability into every release.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <nav class="section-nav" aria-label="Projects section navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="projects__inner">
+        <header class="projects__header">
+          <p class="projects__eyebrow">Selected work</p>
+          <h2 id="projects-title">Our Projects</h2>
+          <p>
+            A glimpse at the digital experiences and systems we create with
+            thoughtful design and dependable technology.
+          </p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project-card">
+            <a class="project-card__preview" href="https://thebrillthrill.com" target="_blank" rel="noopener noreferrer"
+              aria-label="Visit the BrillThrill website">
+              <img src="assets/images/projects/brillthrill.png" alt="BrillThrill handmade and homemade products website"
+                loading="lazy" />
+              <span class="project-card__visual-label">01 / LIVE PROJECT</span>
+            </a>
+            <div class="project-card__details">
+              <p class="project-card__category">E-commerce · Production</p>
+              <h3>BrillThrill</h3>
+              <p>
+                An online destination for thoughtfully crafted handmade and
+                homemade products.
+              </p>
+              <a class="project-card__link" href="https://thebrillthrill.com" target="_blank"
+                rel="noopener noreferrer">thebrillthrill.com <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--intelligence" aria-hidden="true">
+              <span class="project-card__visual-label">02 / AI &amp; DATA</span>
+              <div class="project-art project-art--intelligence">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="project-card__details">
+              <p class="project-card__category">AI &amp; innovation</p>
+              <h3>Intelligent Workflows</h3>
+              <p>
+                Practical AI and automation that help teams turn complex
+                processes into smarter work.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--cloud" aria-hidden="true">
+              <span class="project-card__visual-label">03 / CLOUD SYSTEMS</span>
+              <div class="project-art project-art--cloud">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="project-card__details">
+              <p class="project-card__category">DevOps &amp; cloud</p>
+              <h3>Cloud Foundations</h3>
+              <p>
+                Resilient infrastructure and delivery systems designed for
+                reliable, continuous growth.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <nav class="section-nav" aria-label="Contact section navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="contact__inner">
+        <div class="contact__content">
+          <p class="contact__eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something great together.</h2>
+          <p>
+            Have an idea in mind? Our team is ready to help turn it into
+            something real.
+          </p>
+          <div class="contact__details" aria-label="Contact details">
+            <a class="contact__meta-link" href="mailto:trioinfo01@gmail.com">trioinfo01@gmail.com</a>
+            <a class="contact__meta-link" href="tel:+919629129936">+919629129936</a>
+            <a class="contact__meta-link contact__meta-link--social"
+              href="https://www.instagram.com/trioinfo.in?utm_source=qr&amp;avpt=MWZobnZ2eWdyM2k4dw%3D%3D"
+              target="_blank" rel="noopener noreferrer" aria-label="TrioInfo on Instagram (@trioinfo.in)">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+              </svg>
+              <span>@trioinfo.in</span>
+            </a>
+          </div>
+          <div class="contact__actions">
+            <a class="contact__button" href="#services">Explore our services</a>
+            <a class="contact__link" href="#projects">See our projects <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="contact__image-wrap">
+          <form class="contact__message-form" id="contact-message-form">
+            <label class="contact__message-label" for="contact-message">
+              Send us a message
+            </label>
+            <textarea class="contact__message-input" id="contact-message" name="message" rows="3"
+              placeholder="Type your message here..." required></textarea>
+            <button class="contact__send-button" type="submit">
+              Send Message <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <img class="contact__image" src="assets/images/character1.png"
+            alt="Three teammates working together on their laptops" loading="lazy" />
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <a class="site-footer__brand" href="#home" aria-label="TrioInfo home">
+        <img src="assets/images/logo.png" alt="" />
+        <span>TRIOINFO</span>
+      </a>
+      <nav class="site-footer__nav" aria-label="Footer navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.instagram.com/trioinfo.in?utm_source=qr&amp;avpt=MWZobnZ2eWdyM2k4dw%3D%3D" target="_blank"
+          rel="noopener noreferrer">Instagram</a>
+      </nav>
+      <p class="site-footer__copyright">
+        &copy; 2026 TrioInfo. All rights reserved.
+      </p>
+    </div>
+  </footer>
 </body>
+
 </html>
